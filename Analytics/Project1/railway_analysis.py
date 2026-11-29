@@ -8,6 +8,11 @@
 #                compare their track widths, and visualize
 #                railway gauge data using graphs.
 # ==========================================================
+# =====================================
+# SCENARIO 1:  Basic Data Loading & Cleaning
+# =====================================
+# Q1. Load the railway gauge CSV dataset into a Pandas DataFrame.
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -45,6 +50,7 @@ print("\nDataset Cleaning Completed!")
 # =====================================
 # SCENARIO 2: SIMPLE VISUALIZATION
 # =====================================
+# Q2. Display the first 5 rows of the dataset.
 
 print("\nSCENARIO 2: RAILWAY TRACK GROWTH")
 
@@ -90,6 +96,7 @@ else:
 # =====================================
 # SCENARIO 3: FILTERING + BAR CHART
 # =====================================
+# Q3. Display all column names in the dataset.
 
 print("\nSCENARIO 3: GAUGE COMPARISON AFTER 2000")
 
@@ -155,6 +162,7 @@ print(gauge_totals.idxmax())
 # =====================================
 # SCENARIO 4: FEATURE ENGINEERING
 # =====================================
+# Q4. Check whether the dataset contains any missing values.
 
 print("\nSCENARIO 4: GAUGE CONTRIBUTION")
 
@@ -193,6 +201,7 @@ print(gauge_sum.idxmax())
 # ============================================
 # SCENARIO 5: ADVANCED ANALYSIS
 # ============================================
+# Q5. Replace all missing values with 0.
 
 print("\nSCENARIO 5: ADVANCED RAILWAY ANALYSIS")
 
@@ -293,6 +302,8 @@ for col in ["Broad Gauge", "Metre Gauge", "Narrow Gauge"]:
     print(col, "Overall Change:", change)
 
 # PART 6: FINAL CONCLUSION
+# Q6. Convert Broad Gauge, Metre Gauge, Narrow Gauge,
+#     and Total columns into numeric data types.
 
 print("\nFINAL CONCLUSION")
 
