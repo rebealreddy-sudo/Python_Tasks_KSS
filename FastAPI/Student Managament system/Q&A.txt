@@ -1,0 +1,44 @@
+1. What is CRUD in FastAPI?
+CRUD stands for Create, Read, Update, and Delete. These are the four basic operations used to manage
+data. In a student management API, POST adds a student, GET reads student details, PUT updates a
+student, and DELETE removes a student.
+
+2. Why do we use the POST method for inserting data?
+POST is used to send new data to the server and create a resource. For example, POST /students sends a
+student's name, age, course, and marks to the API so a new student record can be added.
+
+3. Difference between PUT and PATCH
+PUT is generally used to replace the complete resource with the data provided. PATCH is used to update
+only selected fields of a resource. For example, PUT may send all student details, while PATCH may send
+only the student's marks.
+
+4. What is the path parameter?
+A path parameter is a value included directly in the URL to identify a particular resource. In /students/{id}, id is
+the path parameter. For example, /students/2 requests the student whose ID is 2.
+
+5. What is the request body in FastAPI?
+The request body is the data sent by the client to the API, usually in JSON format. For example, when adding
+a student, the request body can contain name, age, course, and marks.
+
+6. Why do we use Pydantic models?
+Pydantic models define the expected structure and data types of input data. FastAPI uses them to validate
+incoming data, convert compatible values, and provide clear validation errors when the input is invalid.
+
+7. What status code is returned for successful deletion?
+A successful DELETE request commonly returns HTTP 200 OK when the API sends a response message, or
+HTTP 204 No Content when it returns no response body. The status code depends on how the endpoint is
+implemented.
+
+8. How can we check whether a student exists before updating?
+Search the students list for a record with the requested ID. If a matching student is found, update its fields. If
+no matching student is found, return an HTTP 404 Not Found response.
+
+9. What happens if duplicate IDs are inserted?
+If the application does not check for duplicate IDs, more than one student may have the same ID in the list.
+This can make it unclear which student should be retrieved, updated, or deleted. Check whether the ID
+already exists before inserting a record.
+
+10. How does FastAPI automatically generate Swagger UI?
+FastAPI reads the API routes, HTTP methods, parameters, request models, and response information from
+the application. It uses this information to generate an OpenAPI schema and provides an interactive Swagger
+UI page at /docs by default.
