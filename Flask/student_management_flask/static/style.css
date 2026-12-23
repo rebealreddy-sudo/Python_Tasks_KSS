@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f9; color: #222; }
+header { background: #183153; color: white; padding: 18px 7%; }
+header h1 { margin: 0; font-size: 24px; }
+main { max-width: 1050px; margin: 35px auto; padding: 0 20px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; }
+.button, button { background: #1769aa; color: white; border: 0; padding: 10px 15px; border-radius: 5px; text-decoration: none; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 18px; box-shadow: 0 2px 8px #0001; }
+th, td { padding: 13px; text-align: left; border-bottom: 1px solid #e5e8ec; }
+th { background: #eaf0f6; }
+.actions { display: flex; align-items: center; gap: 12px; }
+.actions form { margin: 0; }
+.actions a { color: #1769aa; }
+.delete { background: #c0392b; padding: 7px 10px; }
+.student-form { background: white; padding: 24px; max-width: 500px; display: grid; gap: 10px; border-radius: 8px; }
+.student-form input { padding: 10px; border: 1px solid #cbd2d9; border-radius: 4px; }
+.student-form a { color: #1769aa; margin-top: 8px; }
+.message { background: #e2f5e9; color: #176b37; padding: 12px; border-radius: 5px; }
+.empty { text-align: center; color: #777; }
