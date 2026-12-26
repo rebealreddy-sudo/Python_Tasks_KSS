@@ -1,19 +1,246 @@
-* { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f9; color: #222; }
-header { background: #183153; color: white; padding: 18px 7%; }
-header h1 { margin: 0; font-size: 24px; }
-main { max-width: 1050px; margin: 35px auto; padding: 0 20px; }
-.topbar { display: flex; justify-content: space-between; align-items: center; }
-.button, button { background: #1769aa; color: white; border: 0; padding: 10px 15px; border-radius: 5px; text-decoration: none; cursor: pointer; }
-table { width: 100%; border-collapse: collapse; background: white; margin-top: 18px; box-shadow: 0 2px 8px #0001; }
-th, td { padding: 13px; text-align: left; border-bottom: 1px solid #e5e8ec; }
-th { background: #eaf0f6; }
-.actions { display: flex; align-items: center; gap: 12px; }
-.actions form { margin: 0; }
-.actions a { color: #1769aa; }
-.delete { background: #c0392b; padding: 7px 10px; }
-.student-form { background: white; padding: 24px; max-width: 500px; display: grid; gap: 10px; border-radius: 8px; }
-.student-form input { padding: 10px; border: 1px solid #cbd2d9; border-radius: 4px; }
-.student-form a { color: #1769aa; margin-top: 8px; }
-.message { background: #e2f5e9; color: #176b37; padding: 12px; border-radius: 5px; }
-.empty { text-align: center; color: #777; }
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f9;
+    color: #222;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #172e50;
+    color: white;
+    padding: 25px 6%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 86%;
+    max-width: 1400px;
+    margin: 45px auto;
+}
+
+
+/* SUCCESS MESSAGE */
+
+.alert {
+    background-color: #e0f4e9;
+    color: #167343;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 35px;
+}
+
+
+/* STUDENT RECORDS HEADING */
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.top-bar h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+
+/* ADD STUDENT BUTTON */
+
+.add-btn {
+    background-color: #1c6bb0;
+    color: white;
+    padding: 14px 22px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+.add-btn:hover {
+    background-color: #15558c;
+}
+
+
+/* SEARCH BOX */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-form input {
+    width: 350px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-form input:focus {
+    border-color: #1c6bb0;
+}
+
+
+/* SEARCH BUTTON */
+
+.search-btn {
+    background-color: #1c6bb0;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: #15558c;
+}
+
+
+/* RESET BUTTON */
+
+.reset-btn {
+    background-color: #64748b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 23px;
+}
+
+.reset-btn:hover {
+    background-color: #475569;
+}
+
+
+/* STUDENT TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+th {
+    background-color: #e6eef8;
+    padding: 18px;
+    text-align: left;
+    font-size: 17px;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 17px;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* ACTION BUTTONS */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.actions form {
+    margin: 0;
+}
+
+
+/* EDIT AND DELETE COMMON STYLE */
+
+.edit-btn,
+.delete-btn {
+    width: 45px;
+    height: 45px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* PENCIL BUTTON */
+
+.edit-btn {
+    background-color: #f59e0b;
+}
+
+.edit-btn:hover {
+    background-color: #d97706;
+    transform: scale(1.1);
+}
+
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+    transform: scale(1.1);
+}
+
+
+/* NO STUDENTS MESSAGE */
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: gray;
+}
+
+
+/* SMALL SCREENS */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        overflow-x: auto;
+    }
+
+    .search-form {
+        flex-wrap: wrap;
+    }
+
+    .search-form input {
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 12px;
+    }
+}
